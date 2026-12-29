@@ -1,0 +1,73 @@
+{
+  "_note": "Every open choice of the build, with its place in the report (2024 Work Trend Index Annual Report, edition of 7 June 2024). The report states no answer options, no weights and no screening question: the values below are our choices, not the authors'.",
+  "report_pdf": "2024_Work_Trend_Index_Annual_Report_6_7_24_666b2e2fafceb.pdf",
+  "export_csv": "survey_export.csv",
+  "question_page": 6,
+  "question_number": 1,
+  "C7_use_column_by": "label",
+  "C7_use_column_name": "Q12",
+  "columns": {
+    "id": "RESPID",
+    "status": "STATUS",
+    "market": "MARKET",
+    "region": "REGION",
+    "sample": "SAMPLE",
+    "metro": "METRO",
+    "employment": "S2",
+    "desk": "S3",
+    "weight": "WEIGHT"
+  },
+  "status_complete": [
+    1
+  ],
+  "C4_screen": "employment_and_desk",
+  "C4_employment_codes_kept": [
+    1,
+    2
+  ],
+  "C4_desk_codes_kept": [
+    1
+  ],
+  "C1_scale": {
+    "1": "Several times a day",
+    "2": "About once a day",
+    "3": "Several times a week",
+    "4": "About once a week",
+    "5": "A few times a month",
+    "6": "Less often than that",
+    "7": "Never",
+    "98": "Don't know"
+  },
+  "C1_use_codes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "C1_alternatives": {
+    "at_least_monthly": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "at_least_weekly": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "C2_dont_know_code": 98,
+  "C2_dont_know": "keep_as_nonuser",
+  "C3_sample_national_code": 1,
+  "C3_us_base": "national_only",
+  "C5_weights": "none",
+  "C6_region": "equal_mean_of_markets",
+  "C6_global": "pooled_responses",
+  "main_market": "US",
+  "_markets_note": "Market and region names as the export is assumed to carry them, in the report's spelling of page 30 (US, UK)."
+}

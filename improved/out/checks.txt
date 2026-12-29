@@ -1,0 +1,60 @@
+PASS	default: US share (main number)	ours 83.601610	true 83.601610
+PASS	default: global share	ours 66.362659	true 66.362659
+PASS	default: region Asia-Pacific	ours 67.361265	true 67.361265
+PASS	default: region Europe	ours 65.303335	true 65.303335
+PASS	default: region Latin America	ours 63.161100	true 63.161100
+PASS	default: region North America	ours 71.659818	true 71.659818
+PASS	default: markets off (count)	ours 0.000000	true 0.000000
+PASS	default: markets with a wrong base or user count	ours 0.000000	true 0.000000
+PASS	default: flow rows_in_file	ours 41455.000000	true 41455.000000
+PASS	default: flow complete	ours 40448.000000	true 40448.000000
+PASS	default: flow knowledge_workers	ours 33800.000000	true 33800.000000
+PASS	default: flow in_base_sample	ours 31000.000000	true 31000.000000
+PASS	default: number of markets	ours 31.000000	true 31.000000
+PASS	at_least_monthly: US share (main number)	ours 77.263581	true 77.263581
+PASS	at_least_monthly: global share	ours 61.154360	true 61.154360
+PASS	at_least_monthly: region Asia-Pacific	ours 62.031734	true 62.031734
+PASS	at_least_monthly: region Europe	ours 60.119872	true 60.119872
+PASS	at_least_monthly: region Latin America	ours 58.393704	true 58.393704
+PASS	at_least_monthly: region North America	ours 66.275295	true 66.275295
+PASS	at_least_monthly: markets off (count)	ours 0.000000	true 0.000000
+PASS	drop_dk: US share (main number)	ours 84.623218	true 84.623218
+PASS	drop_dk: global share	ours 68.717326	true 68.717326
+PASS	drop_dk: region Asia-Pacific	ours 69.428916	true 69.428916
+PASS	drop_dk: region Europe	ours 67.384443	true 67.384443
+PASS	drop_dk: region Latin America	ours 65.314897	true 65.314897
+PASS	drop_dk: region North America	ours 73.489317	true 73.489317
+PASS	drop_dk: markets off (count)	ours 0.000000	true 0.000000
+PASS	with_boost: US share (main number)	ours 89.864686	true 89.864686
+PASS	with_boost: global share	ours 68.496834	true 68.496834
+PASS	with_boost: region Asia-Pacific	ours 67.361265	true 67.361265
+PASS	with_boost: region Europe	ours 65.303335	true 65.303335
+PASS	with_boost: region Latin America	ours 63.161100	true 63.161100
+PASS	with_boost: region North America	ours 74.791356	true 74.791356
+PASS	with_boost: markets off (count)	ours 0.000000	true 0.000000
+PASS	weighted: US share (main number)	ours 89.174583	true 89.174583
+PASS	weighted: global share	ours 76.081489	true 76.081489
+PASS	weighted: region Asia-Pacific	ours 75.766919	true 75.766919
+PASS	weighted: region Europe	ours 74.372228	true 74.372228
+PASS	weighted: region Latin America	ours 72.678891	true 72.678891
+PASS	weighted: region North America	ours 79.833573	true 79.833573
+PASS	weighted: markets off (count)	ours 0.000000	true 0.000000
+PASS	desk_only: US share (main number)	ours 80.648065	true 80.648065
+PASS	desk_only: global share	ours 63.124783	true 63.124783
+PASS	desk_only: region Asia-Pacific	ours 64.147365	true 64.147365
+PASS	desk_only: region Europe	ours 61.930623	true 61.930623
+PASS	desk_only: region Latin America	ours 59.962969	true 59.962969
+PASS	desk_only: region North America	ours 68.745565	true 68.745565
+PASS	desk_only: markets off (count)	ours 0.000000	true 0.000000
+PASS	stop when a needed column is missing (1 = stopped)	ours 1.000000	true 1.000000
+PASS	stop when the use question is not in the report (1 = stopped)	ours 1.000000	true 1.000000
+PASS	stop when two columns carry the use question's label (1 = stopped)	ours 1.000000	true 1.000000
+PASS	command line exit code	ours 0.000000	true 0.000000
+PASS	command line wrote shares_by_market.tsv (1 = yes)	ours 1.000000	true 1.000000
+ALL PASS: 53 checks, 0 failed
+
+Run again from a clean copy in a new temporary folder (Mon Dec 28 21:39:40 PST 2026): the made-up export (seed 7) and the three output files are byte-identical to out/made-up-run; the tests give ALL PASS, 53 checks.
+Planted errors: 11 of 11 caught (out/planted.txt).
+Main number against its target: not computed. The respondent file is not public; no match is possible or attempted.
+
+Second check (Mon Dec 28 21:43:46 PST 2026): the use question is now found as the first question printed on page 6 (settings "question_number"), so no wording of the report sits in code/ or test/; the made-up export (its label row carries the report's questions, read at run time) and its link to the report were taken out of out/made-up-run/ (regenerate with test/make_fake.py, seed 7). After the change: the three output files and truth.json byte-identical, ALL PASS 53 checks, 11 of 11 planted errors caught.

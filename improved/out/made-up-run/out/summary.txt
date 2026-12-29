@@ -1,0 +1,8 @@
+use question column: Q12
+rows_in_file: 41305
+complete: 40357
+knowledge_workers: 33800
+in_base_sample: 31000
+answered: 30690
+global share (pct): 54.7475
+main market US share (pct): 38.3065

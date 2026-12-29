@@ -1,0 +1,9 @@
+switch	chosen	alternatives in settings	place in the report	why
+C1 answer options and use rule	seven-point frequency scale plus "don't know"; use = any frequency above "never" (codes 1 to 6)	at least monthly (1 to 5); at least weekly (1 to 4)	page 6 (question only; no answer options printed); page 27 ("AI Power Users": at least several times a week)	the headline says "use AI at work" with no threshold; the report uses a threshold only for power users
+C2 "don't know"	kept in the denominator as a non-user	dropped	not stated	the share is of knowledge workers, and a respondent who does not know is not counted as a user
+C3 US base	national sample of 1,000 only	national plus the 2,800 metro boost, unweighted	page 27 (boost); page 30 ("By Market")	the US cell sits beside 30 markets of 1,000 each; the metro results are reported in nine separate summaries
+C4 knowledge worker screen	full-time employed or self-employed, and typically works at a desk	desk screen only	page 27 (methodology and definition of knowledge workers)	both conditions are in the methodology
+C5 weights	none	a weight column in the export	page 27 (no weight stated for this survey; the weighting sentence of page 28 is for a LinkedIn survey)	no weight is stated
+C6 aggregation	region = equal mean of its markets; global = pooled over all national-sample responses	region pooled; global = equal mean of markets	page 27 ("aggregated across all responses to provide an average"); regions not stated	global by the report's words; regions not stated
+C7 column of the use question	matched by its label against the question text read from the report	a fixed variable name	page 6	no variable names are published
+C8 layout of the export	one CSV, row 1 variable names, row 2 question labels, one row per interview, status and sample-source codes as in settings	column names in settings	not stated	usual layout of an online-panel export; every name is a setting

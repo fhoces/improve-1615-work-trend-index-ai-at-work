@@ -1,0 +1,12 @@
+CAUGHT	wrong filter: part-time workers kept	FAILED: 53 checks, 38 failed
+CAUGHT	wrong filter: workers not at a desk kept	FAILED: 53 checks, 38 failed
+CAUGHT	wrong filter: interviews removed for quality kept	FAILED: 53 checks, 46 failed
+CAUGHT	US base takes in the metro boost	FAILED: 53 checks, 22 failed
+CAUGHT	never counted as use	FAILED: 53 checks, 43 failed
+CAUGHT	a few times a month left out of use	FAILED: 53 checks, 43 failed
+CAUGHT	don't know dropped from the denominator	FAILED: 53 checks, 36 failed
+CAUGHT	wrong aggregation: global as mean of regions	FAILED: 53 checks, 6 failed
+CAUGHT	wrong aggregation: regions pooled	FAILED: 53 checks, 24 failed
+CAUGHT	a weight applied when weights are off	FAILED: 53 checks, 35 failed
+CAUGHT	wrong key: market taken from the region column	FAILED: 11 checks, 8 failed
+ALL CAUGHT: 11 planted errors, 11 caught
