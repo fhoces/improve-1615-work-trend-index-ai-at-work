@@ -5,8 +5,8 @@
 | Study | 2024 Work Trend Index Annual Report: AI at Work Is Here. Now Comes the Hard Part |
 | Authors | Microsoft and LinkedIn, 2024 |
 | Version used | Full report, edition of 7 June 2024 (39 pages), linked from https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code of ours, written from the report, runs from the survey answers to the published shares; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code of ours, written from the report, runs from the survey answers to the published shares; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 3.46 dollars at API list prices: 1.77 for the searches, the code and its checks and 1.69 for the second check and this repository |
